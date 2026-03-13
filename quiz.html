@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Quiz</title>
+    <link rel="stylesheet" href="style.css" class="stylesheet" />
+  </head>
+  <body>
+    <div id="quiz-container">
+      <h1>JavaScript Fundamentals Quiz</h1>
+
+      <div id="question-container"></div>
+      <div id="options-container"></div>
+
+      <button id="start-button">Start Quiz</button>
+      <button id="next-button">Next Question</button>
+    </div>
+
+    <div id="score-container" class="hidden">
+      <h2 id="displayScore"></h2>
+
+      <p>Would you like to continue to:</p>
+
+      <button id="next-round-button">Continue</button>
+
+      <p>or select a different level:</p>
+
+      <select id="level-select">
+        <option value="level1">Level 1</option>
+        <option value="level2">Level 2</option>
+        <option value="level3">Level 3</option>
+      </select>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
